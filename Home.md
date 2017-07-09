@@ -1,0 +1,3 @@
+- https://github.com/macintoshhelper/learn-polymer
+- https://github.com/PolymerLabs/polymer-patterns
+- 
